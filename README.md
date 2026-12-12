@@ -44,3 +44,6 @@ ncspot, there is more information [here](/doc/developers.md).
 ## Packaging
 Information about provided files, how to generate some of them and current package status accross
 platforms can be found [here](/doc/package_maintainers.md).
+
+## Local Notes
+- Cloned and verified on 2026-12-12.
